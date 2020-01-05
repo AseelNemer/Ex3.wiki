@@ -1,4 +1,11 @@
-# # The Class Of Node Methods
+#Node Constructor
+* node(node_data n): initialize node to be the same as node_data n.
+* node(Point3D p): initialize node by location 
+param p is the location where we want the node to be. 
+* node(int key,Point3D location): initialize the node by giving key and  specific location.
+* node(int key,Point3D location,double weight,int tag):initialize the node by giving key location weight and tag.
+
+ # The Class Of Node Methods
 *  ****getKey():**** Return the key (id) associated with this node.
 * **getLocation():** Return the location (of applicable) of this node, if
 	  none return null.
