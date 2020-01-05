@@ -1,14 +1,15 @@
-# Abut DGraph
-DGraph implemet the interface graph
-DGraph contain the [node](https://github.com/AseelNemer/Ex3/wiki/Node) in hashmap and the [edge](https://github.com/AseelNemer/Ex3/wiki/EdgeData) in another hashmap(each hashmap for every one );
+# About DGraph
+DGraph implemet the interface graph.                                                                                 
+DGraph contain the [node](https://github.com/AseelNemer/Ex3/wiki/Node) in hashmap and the [edge](https://github.com/AseelNemer/Ex3/wiki/EdgeData) in another hashmap(each hashmap for every one ).
 
 # Constructor
-* DGraph(): Default Constructor.
+* DGraph(): Default Constructor that init new hashmap for node and new hashmap for edges both of them are empty.
 ## DGraph Methods:
-* getNode(int key):	  return the node_data by the node_id,
- param key - the node_id
+* getNode(int key):return the node_data by the node_id,
+param key - the node_id
 return the node_data by the node_id, null if none.
-* getEdge(int src, int dest):return the data of the edge (src,dest), null if none.
+* getEdge(int src, int dest):return the data of the edge (src,dest),
+null if none.
 param src
 param dest
 * addNode(node_data n):add a new node to the graph with the given node_data.
